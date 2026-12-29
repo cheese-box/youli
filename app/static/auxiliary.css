@@ -1,0 +1,44 @@
+.back{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--ink);margin-bottom:18px;font-size:17px}
+.back:hover{color:var(--brand);text-decoration:none}
+main,header,#notice{max-width:1480px;margin:32px auto;padding:0 var(--pad)}
+header p,.merchant p{color:var(--muted);margin:8px 0}
+.index main{display:grid;grid-template-columns:26% minmax(0,1fr) 30%;gap:30px}
+section{padding:18px 0;border-top:1px solid var(--border);min-width:0}
+.index main>*{min-width:0}
+.index #case-info{white-space:pre-line}
+.picker{gap:8px}
+.picker button{flex:none;margin:0}
+.index details{margin-top:8px;color:var(--body);font-size:13px}
+.index details summary{color:var(--muted)}
+.index li::marker{font-variant-numeric:tabular-nums;color:var(--muted)}
+.index li{margin-bottom:16px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.index .check{display:flex;align-items:center;gap:8px}
+.index .check input{margin:0;width:16px;height:16px}
+.index #authorization{margin-top:12px}
+.index #notice:not(:empty){padding-block:10px}
+.index #goal{min-height:68px}
+.index #controls{margin-top:16px}
+h2,h3{margin:0 0 10px}h3{margin-top:16px}
+label{display:block;color:var(--body);margin:12px 0 6px;font-size:13px}
+input:not([type=checkbox]),textarea,select{width:100%}textarea{min-height:88px;resize:vertical}
+button{margin:10px 6px 6px 0}
+pre{white-space:pre-wrap;background:var(--soft);padding:14px;font:13px/1.65 monospace;max-height:300px;overflow:auto}
+#busy,.status{margin-left:10px;font:13px system-ui;color:var(--warn)}
+ol{padding:0 0 0 16px}li{padding-left:8px}
+body[data-busy=true] main{opacity:.65;pointer-events:none}
+.merchant main{max-width:850px}
+.scenario{display:flex;align-items:center;gap:16px;margin:26px 0 0;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.scenario select{width:auto;flex:1;max-width:320px}
+.merchant small{display:block;margin-top:10px}
+.merchant textarea{display:block}
+.merchant #send{min-width:84px;float:right;margin:8px 0 0 12px}
+.merchant #messages .customer{padding-left:16px;border-left:2px solid var(--brand)}
+.merchant #messages strong{font-size:13px;font-weight:500}
+.merchant article p{font-size:15px}
+.merchant article{padding:12px 0;border-bottom:1px solid var(--line)}
+.merchant article p{color:var(--body);white-space:pre-wrap}
+.customer strong{color:var(--brand)}
+#messages{margin:0 0 20px}
+@media(max-width:1080px){.index main{grid-template-columns:35% minmax(0,1fr)}.timeline{grid-column:1/-1}}
+@media(max-width:700px){.index main{display:block}main,header{margin:20px auto}}
+

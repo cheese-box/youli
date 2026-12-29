@@ -1,0 +1,1009 @@
+[
+  {
+    "id": "consumer-law-20",
+    "topics": [
+      [
+        "宣传",
+        "误导",
+        "翻新",
+        "促销",
+        "欺诈"
+      ]
+    ],
+    "source_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_0a323e046fba43f0b6e9e977f1e8d5fc.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法第二十条",
+    "article": "第二十条",
+    "issuer": "全国人大常委会",
+    "content": "商品和服务信息应当真实全面，经营者应如实答复咨询并明码标价。",
+    "applicability": "核对宣传原文、商品实况及交易时的承诺。宣传不符不直接证明欺诈。",
+    "source_name": "市场监管总局",
+    "effective_from": "2014-03-15",
+    "status": "effective"
+  },
+  {
+    "id": "consumer-law-23",
+    "topics": [
+      [
+        "耐用"
+      ],
+      [
+        "质量",
+        "举证"
+      ]
+    ],
+    "source_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_0a323e046fba43f0b6e9e977f1e8d5fc.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法第二十三条第三款",
+    "article": "第二十三条第三款",
+    "issuer": "全国人大常委会",
+    "content": "特定耐用商品和装修等服务在接受后六个月内发现瑕疵并发生争议时，经营者对有关瑕疵举证。",
+    "applicability": "核实品类、发现时间和争议内容，不能推及所有商品和全部事实。",
+    "source_name": "市场监管总局",
+    "effective_from": "2014-03-15",
+    "status": "effective"
+  },
+  {
+    "id": "consumer-law-24",
+    "topics": [
+      [
+        "质量"
+      ]
+    ],
+    "source_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_0a323e046fba43f0b6e9e977f1e8d5fc.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法第二十四条",
+    "article": "第二十四条",
+    "issuer": "全国人大常委会",
+    "content": "质量不符合要求时先查国家规定和约定。两者皆无时，收货七日内可退货，此后需符合解除条件才能退货，否则可要求换修。依法退换修的必要运输等费用由经营者承担。",
+    "applicability": "先核实质量证据、收货时间、三包规则及维修记录。与无理由退货分开判断。",
+    "source_name": "市场监管总局",
+    "effective_from": "2014-03-15",
+    "status": "effective"
+  },
+  {
+    "id": "consumer-law-25",
+    "topics": [
+      [
+        "无理由",
+        "拆封"
+      ]
+    ],
+    "source_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_0a323e046fba43f0b6e9e977f1e8d5fc.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法第二十五条",
+    "article": "第二十五条",
+    "issuer": "全国人大常委会",
+    "content": "网购等远程销售的商品一般可在收货后七日内无理由退货。商品须完好，退回运费通常由消费者负担，有约定从约定。",
+    "applicability": "检查定作、鲜活易腐、特定数字商品、报刊等法定例外，以及因商品性质不宜退货且购买时已确认的情况。限商品。",
+    "source_name": "市场监管总局",
+    "effective_from": "2014-03-15",
+    "status": "effective",
+    "exclude_topics": [
+      "预付",
+      "线下",
+      "酒店",
+      "续费",
+      "演出",
+      "退票",
+      "培训",
+      "健身"
+    ]
+  },
+  {
+    "id": "consumer-law-26",
+    "topics": [
+      [
+        "条款",
+        "退订",
+        "退票"
+      ]
+    ],
+    "source_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_0a323e046fba43f0b6e9e977f1e8d5fc.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法第二十六条",
+    "article": "第二十六条",
+    "issuer": "全国人大常委会",
+    "content": "格式条款中的重大利害事项应显著提示并应要求说明。不公平地限制消费者权利、减免经营者责任或加重消费者责任的相关内容无效。",
+    "applicability": "保留购买页面与勾选记录。结合条款内容、交易过程和实际损失判断。",
+    "source_name": "市场监管总局",
+    "effective_from": "2014-03-15",
+    "status": "effective"
+  },
+  {
+    "id": "consumer-law-39",
+    "topics": [
+      [
+        "渠道"
+      ]
+    ],
+    "source_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_0a323e046fba43f0b6e9e977f1e8d5fc.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法第三十九条",
+    "article": "第三十九条",
+    "issuer": "全国人大常委会",
+    "content": "可选择与经营者协商、申请调解、向有关行政部门投诉、依据仲裁协议申请仲裁或向法院起诉。",
+    "applicability": "确认具体诉求、受理机关和仲裁协议。检索资料不代表已经提交。",
+    "source_name": "市场监管总局",
+    "effective_from": "2014-03-15",
+    "status": "effective"
+  },
+  {
+    "id": "consumer-law-44",
+    "topics": [
+      [
+        "平台"
+      ]
+    ],
+    "source_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_0a323e046fba43f0b6e9e977f1e8d5fc.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法第四十四条第一款",
+    "article": "第四十四条第一款",
+    "issuer": "全国人大常委会",
+    "content": "网络交易受损时可向销售者或服务者求偿。平台无法提供对方真实名称、地址和有效联系方式时，可向平台求偿。平台另有更有利承诺的，应履行承诺。",
+    "applicability": "核对实际交易主体、平台提供的信息及其具体承诺。",
+    "source_name": "市场监管总局",
+    "effective_from": "2014-03-15",
+    "status": "effective"
+  },
+  {
+    "id": "consumer-law-53",
+    "topics": [
+      [
+        "预付"
+      ]
+    ],
+    "source_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_0a323e046fba43f0b6e9e977f1e8d5fc.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法第五十三条",
+    "article": "第五十三条",
+    "issuer": "全国人大常委会",
+    "content": "预收款后未按约履行时，消费者可要求依约履行或退回预付款，并涉及利息及必要的合理费用。",
+    "applicability": "需有预付款和未按约履行的事实。核对已消费部分，不能一概要求全退。",
+    "source_name": "市场监管总局",
+    "effective_from": "2014-03-15",
+    "status": "effective"
+  },
+  {
+    "id": "consumer-law-55-1",
+    "topics": [
+      [
+        "欺诈",
+        "翻新"
+      ]
+    ],
+    "source_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_0a323e046fba43f0b6e9e977f1e8d5fc.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法第五十五条第一款",
+    "article": "第五十五条第一款",
+    "issuer": "全国人大常委会",
+    "content": "经营者欺诈时，消费者可要求按价款或服务费的三倍增加赔偿，增加部分不足五百元按五百元计算，特别规定优先。",
+    "applicability": "须核实欺诈事实及其对购买决定的影响，不能仅凭商品质量问题推定适用。",
+    "source_name": "市场监管总局",
+    "effective_from": "2014-03-15",
+    "status": "effective"
+  },
+  {
+    "id": "reg-10",
+    "topics": [
+      [
+        "续费"
+      ]
+    ],
+    "source_url": "https://app.www.gov.cn/govdata/gov/202403/19/513111/article.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法实施条例第十条第二款",
+    "article": "第十条第二款",
+    "issuer": "国务院",
+    "content": "自动展期、续费须在接受服务前和展期或续费日期前分别显著提醒。",
+    "applicability": "核对订阅选择、扣费日期、通知送达和显著程度，不能据此直接认定全额退款。",
+    "source_name": "中国政府网",
+    "effective_from": "2024-07-01",
+    "status": "effective"
+  },
+  {
+    "id": "reg-19",
+    "topics": [
+      [
+        "无理由",
+        "拆封"
+      ]
+    ],
+    "source_url": "https://app.www.gov.cn/govdata/gov/202403/19/513111/article.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法实施条例第十九条",
+    "article": "第十九条",
+    "issuer": "国务院",
+    "content": "远程销售不得随意扩大退货例外或默认用户同意排除退货。必要查验和合理调试未损害原有品质、功能、外观时应允许退货。",
+    "applicability": "先判断是否属于可无理由退货的商品，再核实确认过程和商品完好状况。",
+    "source_name": "中国政府网",
+    "effective_from": "2024-07-01",
+    "status": "effective",
+    "exclude_topics": [
+      "预付",
+      "线下",
+      "酒店",
+      "续费",
+      "演出",
+      "退票",
+      "培训",
+      "健身"
+    ]
+  },
+  {
+    "id": "reg-22",
+    "topics": [
+      [
+        "预付"
+      ]
+    ],
+    "source_url": "https://app.www.gov.cn/govdata/gov/202403/19/513111/article.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法实施条例第二十二条",
+    "article": "第二十二条",
+    "issuer": "国务院",
+    "content": "预付消费应书面约定内容、费用、退款和违约责任。经营者停业或迁址要提前告知，消费者可依规定或约定要求履行或返还未消费余额。",
+    "applicability": "核对收款方、合同、使用记录和停业公告。",
+    "source_name": "中国政府网",
+    "effective_from": "2024-07-01",
+    "status": "effective"
+  },
+  {
+    "id": "reg-23",
+    "topics": [
+      [
+        "隐私"
+      ]
+    ],
+    "source_url": "https://app.www.gov.cn/govdata/gov/202403/19/513111/article.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "中华人民共和国消费者权益保护法实施条例第二十三条",
+    "article": "第二十三条",
+    "issuer": "国务院",
+    "content": "经营者不得过度收集个人信息，也不得用默认授权等方式强迫消费者提供与经营活动无直接关系的信息。",
+    "applicability": "核实服务所需数据、拒绝授权后的功能及同意方式。",
+    "source_name": "中国政府网",
+    "effective_from": "2024-07-01",
+    "status": "effective"
+  },
+  {
+    "id": "online-3",
+    "topics": [
+      [
+        "拆封"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/348031.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "最高人民法院关于审理网络消费纠纷案件适用法律若干问题的规定（一）第三条",
+    "article": "第三条",
+    "issuer": "最高人民法院",
+    "content": "为检查商品所作的必要拆封未影响商品完好时，仅以拆封为由排除无理由退货，法院不予支持。",
+    "applicability": "限电子商务商品交易，仍需核对法定例外、查验范围及完好状态。",
+    "source_name": "最高人民法院",
+    "effective_from": "2022-03-15",
+    "status": "effective",
+    "exclude_topics": [
+      "预付",
+      "线下",
+      "酒店",
+      "续费",
+      "演出",
+      "退票",
+      "培训",
+      "健身"
+    ]
+  },
+  {
+    "id": "prepaid-13",
+    "topics": [
+      [
+        "预付"
+      ],
+      [
+        "迁址",
+        "转店",
+        "计时"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/459321.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "最高人民法院关于审理预付式消费民事纠纷案件适用法律若干问题的解释第十三条",
+    "article": "第十三条",
+    "issuer": "最高人民法院",
+    "content": "迁店造成明显不便、未经同意转移合同义务，或限期不限次服务无法正常提供等情形，可请求解除合同。",
+    "applicability": "限多次或持续服务等预付消费，排除多用途卡。核对履约障碍和合同类型。",
+    "source_name": "最高人民法院",
+    "effective_from": "2025-05-01",
+    "status": "effective",
+    "exclude_topics": [
+      "多用途"
+    ]
+  },
+  {
+    "id": "prepaid-14",
+    "topics": [
+      [
+        "预付"
+      ],
+      [
+        "无理由"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/459321.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "最高人民法院关于审理预付式消费民事纠纷案件适用法律若干问题的解释第十四条",
+    "article": "第十四条",
+    "issuer": "最高人民法院",
+    "content": "原则上可在付款后七日内请求退还预付款本金。订约时已从该经营者或其他经营者获得过相同商品或服务的除外。",
+    "applicability": "仅适用于解释范围内的预付消费，排除多用途卡。核对付款时间、既往体验和更有利约定。",
+    "source_name": "最高人民法院",
+    "effective_from": "2025-05-01",
+    "status": "effective",
+    "exclude_topics": [
+      "多用途"
+    ]
+  },
+  {
+    "id": "prepaid-15",
+    "topics": [
+      [
+        "预付"
+      ],
+      [
+        "退款",
+        "停业",
+        "余额"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/459321.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "最高人民法院关于审理预付式消费民事纠纷案件适用法律若干问题的解释第十五条",
+    "article": "第十五条",
+    "issuer": "最高人民法院",
+    "content": "合同解除、无效、被撤销或确定不生效时，剩余本金按预付款扣除已提供商品或服务价款计算，并涉及利息。",
+    "applicability": "核实合同状态、实际履行、优惠与退费原因。排除多用途卡和一次性交付。",
+    "source_name": "最高人民法院",
+    "effective_from": "2025-05-01",
+    "status": "effective",
+    "exclude_topics": [
+      "多用途"
+    ]
+  },
+  {
+    "id": "prepaid-22",
+    "topics": [
+      [
+        "预付"
+      ],
+      [
+        "计时"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/459321.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "最高人民法院关于审理预付式消费民事纠纷案件适用法律若干问题的解释第二十二条",
+    "article": "第二十二条",
+    "issuer": "最高人民法院",
+    "content": "限期不限次服务解除后可按剩余期限占比退款，提前停止服务时可从停供时算。",
+    "applicability": "核对期限、停业日和解除原因。自身原因未按期使用有例外。排除多用途卡。",
+    "source_name": "最高人民法院",
+    "effective_from": "2025-05-01",
+    "status": "effective",
+    "exclude_topics": [
+      "多用途"
+    ]
+  },
+  {
+    "id": "prepaid-25",
+    "topics": [
+      [
+        "预付"
+      ],
+      [
+        "举证",
+        "账目"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/459321.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "law",
+    "title": "最高人民法院关于审理预付式消费民事纠纷案件适用法律若干问题的解释第二十五条",
+    "article": "第二十五条",
+    "issuer": "最高人民法院",
+    "content": "经营者掌握合同或消费余额等证据却无正当理由拒交，法院可按消费者关于证据内容对经营者不利的主张认定争议事实。",
+    "applicability": "限适用该解释的预付消费诉讼，排除多用途卡。保存充值、扣款和索取明细的记录。",
+    "source_name": "最高人民法院",
+    "effective_from": "2025-05-01",
+    "status": "effective",
+    "exclude_topics": [
+      "多用途"
+    ]
+  },
+  {
+    "id": "phone-screen",
+    "topics": [
+      [
+        "质量",
+        "售后"
+      ]
+    ],
+    "source_url": "https://www.ahcaw.gov.cn/ahcaw/content/2026-04/01/content_9366643.htm",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "手机屏幕反复失灵，销售者推给售后",
+    "object_types": [
+      "电子产品类"
+    ],
+    "dispute_types": [
+      "商品质量问题",
+      "售后服务纠纷",
+      "退款退货争议"
+    ],
+    "tags": [
+      "手机",
+      "屏幕",
+      "维修"
+    ],
+    "content": "手机使用不久便无法操作，检测报告未解释拒修原因，销售方拒绝退货。",
+    "outcome": "法院结合保修义务和无法使用的后果，判决解除合同，消费者退手机，门店退还7999元。",
+    "applicability": "核对故障严重程度、检测结论与销售者是否拒绝履行保修。",
+    "related_laws": [
+      "consumer-law-24"
+    ],
+    "source_name": "安徽长安网·临泉法院手机买卖合同纠纷",
+    "published_at": "2026-04-01",
+    "status": "published",
+    "synthetic": false
+  },
+  {
+    "id": "phone-renewed",
+    "topics": [
+      [
+        "翻新",
+        "欺诈",
+        "宣传"
+      ]
+    ],
+    "source_url": "https://rmft.court.gov.cn/1150/jdal/561.jhtml",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "翻新手机当作新机出售",
+    "object_types": [
+      "电子产品类"
+    ],
+    "dispute_types": [
+      "虚假宣传",
+      "退款退货争议"
+    ],
+    "tags": [
+      "手机",
+      "翻新"
+    ],
+    "content": "消费者发现早于自己购机的销售凭据、激活及维修记录。",
+    "outcome": "法院认定卖方隐瞒手机真实状况构成欺诈，支持退款和三倍赔偿。",
+    "applicability": "核对商家对新旧状态的承诺、序列号及售前维修记录。",
+    "related_laws": [
+      "consumer-law-20",
+      "consumer-law-55-1"
+    ],
+    "source_name": "江苏省人民法庭信息网·以旧充新案",
+    "published_at": "2020-01-14",
+    "status": "published",
+    "synthetic": false
+  },
+  {
+    "id": "online-1-case",
+    "topics": [
+      [
+        "宣传",
+        "承诺"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/467931.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "直播间承诺保真，交付木料不符",
+    "object_types": [
+      "日用商品类"
+    ],
+    "dispute_types": [
+      "虚假宣传",
+      "拒绝履行约定"
+    ],
+    "tags": [
+      "直播",
+      "手串"
+    ],
+    "content": "主播承诺手串材质并约定假一赔十，实际材质不符。",
+    "outcome": "法院认定直播承诺构成合同内容，判赔一万元。",
+    "applicability": "该赔付标准来自具体承诺，不能推及其他商品。",
+    "related_laws": [
+      "consumer-law-20",
+      "civil-577"
+    ],
+    "source_name": "最高人民法院·网络消费民事典型案例·案例1",
+    "published_at": "2025-06-16",
+    "status": "published",
+    "synthetic": false
+  },
+  {
+    "id": "online-2-case",
+    "topics": [
+      [
+        "无理由",
+        "拆封"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/467931.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "网店单方排除手提包七日无理由退货",
+    "object_types": [
+      "日用商品类"
+    ],
+    "dispute_types": [
+      "退款退货争议"
+    ],
+    "tags": [
+      "网购",
+      "手提包"
+    ],
+    "content": "商品页写明不支持七日无理由，商家未说明手提包为何不适宜退货。",
+    "outcome": "法院未采纳商家的例外主张，判决买家退包、卖家退款。",
+    "applicability": "比较商品性质与购买时确认过程，此案不直接判断其他商品的拆封后果。",
+    "related_laws": [
+      "consumer-law-25"
+    ],
+    "source_name": "最高人民法院·网络消费民事典型案例·案例2",
+    "published_at": "2025-06-16",
+    "status": "published",
+    "synthetic": false,
+    "exclude_topics": [
+      "线下",
+      "预付",
+      "酒店",
+      "续费",
+      "演出",
+      "退票",
+      "培训",
+      "健身"
+    ]
+  },
+  {
+    "id": "online-3-case",
+    "topics": [
+      [
+        "促销",
+        "误导"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/467931.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "家具促销中客服误导消费者错过优惠",
+    "object_types": [
+      "日用商品类"
+    ],
+    "dispute_types": [
+      "价格及收费争议",
+      "虚假宣传"
+    ],
+    "tags": [
+      "家具",
+      "促销"
+    ],
+    "content": "消费者提前支付定金，客服未说明时间不符，还表示可能获得半价资格。",
+    "outcome": "法院考虑消费者本可重新下单，判商家返还1249.5元。",
+    "applicability": "核对活动规则、沟通时间和能否补救。",
+    "related_laws": [
+      "consumer-law-20"
+    ],
+    "source_name": "最高人民法院·网络消费民事典型案例·案例3",
+    "published_at": "2025-06-16",
+    "status": "published",
+    "synthetic": false
+  },
+  {
+    "id": "online-4-case",
+    "topics": [
+      [
+        "退票",
+        "条款"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/467931.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "演唱会退票条件有两种解释",
+    "object_types": [
+      "生活服务类"
+    ],
+    "dispute_types": [
+      "退款退货争议",
+      "合同违约"
+    ],
+    "tags": [
+      "演出",
+      "退票"
+    ],
+    "content": "平台与购票者对再次购票的退票限制理解不同。",
+    "outcome": "法院作出不利于条款提供方的解释，平台退还剩余两成票款。",
+    "applicability": "关注具体退票条款及购票记录，不能推导出任意退票权。",
+    "related_laws": [
+      "consumer-law-26",
+      "civil-498"
+    ],
+    "source_name": "最高人民法院·网络消费民事典型案例·案例4",
+    "published_at": "2025-06-16",
+    "status": "published",
+    "synthetic": false
+  },
+  {
+    "id": "online-5-case",
+    "topics": [
+      [
+        "隐私"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/467931.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "查词软件强制收集手机号",
+    "object_types": [
+      "数字虚拟商品类"
+    ],
+    "dispute_types": [
+      "个人权益侵害"
+    ],
+    "tags": [
+      "软件",
+      "手机号"
+    ],
+    "content": "查词功能并不需要手机号，应用默认同意隐私政策，拒绝即退出。",
+    "outcome": "法院判令删除所收集的信息、赔礼道歉并赔偿合理支出。",
+    "applicability": "对比基本功能的必要信息及撤回同意方式。",
+    "related_laws": [
+      "reg-23",
+      "consumer-29",
+      "civil-1037"
+    ],
+    "source_name": "最高人民法院·网络消费民事典型案例·案例5",
+    "published_at": "2025-06-16",
+    "status": "published",
+    "synthetic": false
+  },
+  {
+    "id": "prepaid-1-case",
+    "topics": [
+      [
+        "预付"
+      ],
+      [
+        "培训",
+        "迁址"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/459331.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "培训班迁址后上课明显不便",
+    "object_types": [
+      "教育培训类",
+      "预付消费类"
+    ],
+    "dispute_types": [
+      "预付消费纠纷",
+      "合同违约",
+      "退款退货争议"
+    ],
+    "tags": [
+      "培训",
+      "迁址"
+    ],
+    "content": "舞蹈班迁至远离住所的地点，通勤时间和费用明显增加。",
+    "outcome": "法院支持解除合同，判退培训费2473.97元。",
+    "applicability": "比较原址、新址、通勤成本及选择该课程的原因。",
+    "related_laws": [
+      "consumer-law-53"
+    ],
+    "source_name": "最高人民法院·涉预付式消费典型案例·案例1",
+    "published_at": "2025-03-14",
+    "status": "published",
+    "synthetic": false,
+    "exclude_topics": [
+      "多用途"
+    ]
+  },
+  {
+    "id": "prepaid-2-case",
+    "topics": [
+      [
+        "预付"
+      ],
+      [
+        "乐园",
+        "计时",
+        "停业"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/459331.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "儿童乐园年卡在有效期内停用",
+    "object_types": [
+      "生活服务类",
+      "预付消费类",
+      "母婴用品类"
+    ],
+    "dispute_types": [
+      "预付消费纠纷",
+      "退款退货争议"
+    ],
+    "tags": [
+      "乐园",
+      "计时",
+      "停业"
+    ],
+    "content": "消费者购买不限次数年卡，乐园在合同期内停止营业。",
+    "outcome": "法院按停业时剩余期限折算，判退599元。",
+    "applicability": "先分清计时卡与计次卡，再核实停止服务日。",
+    "related_laws": [
+      "consumer-law-53"
+    ],
+    "source_name": "最高人民法院·涉预付式消费典型案例·案例2",
+    "published_at": "2025-03-14",
+    "status": "published",
+    "synthetic": false,
+    "exclude_topics": [
+      "多用途"
+    ]
+  },
+  {
+    "id": "prepaid-3-case",
+    "topics": [
+      [
+        "预付"
+      ],
+      [
+        "健身",
+        "计次",
+        "赠送",
+        "停业"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/459331.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "健身房停业后如何计算赠送次数",
+    "object_types": [
+      "预付消费类",
+      "生活服务类"
+    ],
+    "dispute_types": [
+      "预付消费纠纷",
+      "退款退货争议",
+      "合同违约"
+    ],
+    "tags": [
+      "健身",
+      "停业",
+      "计次",
+      "赠送"
+    ],
+    "content": "消费者支付2000元购买50次健身服务，另赠10次，使用12次后商家停业。",
+    "outcome": "法院按承诺的60次计算，判退剩余48次对应的1600元。",
+    "applicability": "核实赠送方案、消费次数和停业原因。",
+    "related_laws": [
+      "consumer-law-53"
+    ],
+    "source_name": "最高人民法院·涉预付式消费典型案例·案例3",
+    "published_at": "2025-03-14",
+    "status": "published",
+    "synthetic": false,
+    "exclude_topics": [
+      "多用途"
+    ]
+  },
+  {
+    "id": "prepaid-4-case",
+    "topics": [
+      [
+        "预付"
+      ],
+      [
+        "账目",
+        "美容",
+        "余额"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/459331.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "美容预付卡余额与消费记录不一致",
+    "object_types": [
+      "美妆个护类",
+      "预付消费类"
+    ],
+    "dispute_types": [
+      "预付消费纠纷",
+      "退款退货争议"
+    ],
+    "tags": [
+      "美容",
+      "账目",
+      "余额"
+    ],
+    "content": "双方对消费次数和余额有争议，门店掌握账本却未提交完整记录。",
+    "outcome": "法院综合银行流水、部分档案和服务频率等证据酌定退费。",
+    "applicability": "保留每笔付款凭据和核销明细。",
+    "related_laws": [
+      "prepaid-25"
+    ],
+    "source_name": "最高人民法院·涉预付式消费典型案例·案例4",
+    "published_at": "2025-03-14",
+    "status": "published",
+    "synthetic": false,
+    "exclude_topics": [
+      "多用途"
+    ]
+  },
+  {
+    "id": "consumer-1-case",
+    "topics": [
+      [
+        "续费"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/494701.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "视频会员续费提示不显著",
+    "object_types": [
+      "数字虚拟商品类"
+    ],
+    "dispute_types": [
+      "价格及收费争议",
+      "个人权益侵害"
+    ],
+    "tags": [
+      "续费",
+      "视频"
+    ],
+    "content": "连续包年扣款前，平台内提醒难以找到，短信又发送失败。",
+    "outcome": "法院判平台赔偿占用资金期间的利息损失。",
+    "applicability": "关注提醒的显著性及送达情况，结果不等同于必然退回全部订阅费。",
+    "related_laws": [
+      "reg-10",
+      "consumer-8",
+      "consumer-9"
+    ],
+    "source_name": "最高人民法院·消费者权益保护典型案例·案例1",
+    "published_at": "2026-03-15",
+    "status": "published",
+    "synthetic": false
+  },
+  {
+    "id": "consumer-2-case",
+    "topics": [
+      [
+        "退订",
+        "条款"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/494701.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "提前两周退订客房仍被扣全款",
+    "object_types": [
+      "生活服务类"
+    ],
+    "dispute_types": [
+      "退款退货争议",
+      "合同违约"
+    ],
+    "tags": [
+      "酒店",
+      "退订"
+    ],
+    "content": "消费者订房两小时后取消，客栈以超时为由拒退全部房费。",
+    "outcome": "法院考虑再销售可能及实际损失，判退1000元。",
+    "applicability": "比较取消时间、离入住的间隔及实际损失。",
+    "related_laws": [
+      "consumer-law-26",
+      "civil-496",
+      "civil-497"
+    ],
+    "source_name": "最高人民法院·消费者权益保护典型案例·案例2",
+    "published_at": "2026-03-15",
+    "status": "published",
+    "synthetic": false
+  },
+  {
+    "id": "consumer-3-case",
+    "topics": [
+      [
+        "欺诈",
+        "宣传"
+      ]
+    ],
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/494701.html",
+    "source_verified": true,
+    "checked_at": "2026-12-26",
+    "kind": "case",
+    "title": "夸大理疗功效诱导消费",
+    "object_types": [
+      "生活服务类",
+      "美妆个护类"
+    ],
+    "dispute_types": [
+      "虚假宣传",
+      "退款退货争议"
+    ],
+    "tags": [
+      "理疗",
+      "宣传"
+    ],
+    "content": "门店以治疗疾病为卖点招揽顾客，实际仅使用普通护肤品。",
+    "outcome": "法院认定欺诈，判退理疗费并增加三倍赔偿。",
+    "applicability": "比较宣传内容、实际服务和购买动机，效果不佳本身不足以证明欺诈。",
+    "related_laws": [
+      "consumer-law-20",
+      "consumer-law-55-1"
+    ],
+    "source_name": "最高人民法院·消费者权益保护典型案例·案例3",
+    "published_at": "2026-03-15",
+    "status": "published",
+    "synthetic": false
+  }
+]

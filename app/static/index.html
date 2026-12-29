@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有理 · M0 联调</title>
+<link rel="stylesheet" href="/ui/theme.css"><link rel="stylesheet" href="/ui/auxiliary.css"><link rel="icon" href="/ui/mark.svg">
+ 
+</head>
+<body class="index"><header><a class="back" href="/#home" title="返回工作台"><img width="26" src="/ui/mark.svg" alt="">有理</a><h1>授权流程联调<span id="busy" role="status"></span></h1>
+<p>仅供本机联调</p></header>
+<div id="notice" role="alert"></div>
+<main>
+<aside>
+<section><h2>案件</h2><label for="cases">选择已有案件</label><div class="row picker"><select id="cases" aria-label="选择案件"></select>
+<button id="refresh" class="secondary">刷新</button></div></section>
+<section><h2>创建案件</h2><form id="case-form">
+<label for="title">案件名称</label><input id="title" maxlength="120" required value="手机质量问题拒退">
+<label for="description">消费事实</label><textarea id="description" maxlength="10000" required>购买手机后发现屏幕故障，商家拒绝退款。</textarea>
+<label for="goal">维权目标</label><textarea id="goal" maxlength="2000" required>退货退款</textarea>
+<button class="primary" type="submit">创建案件</button></form></section>
+<p class="muted">本地单用户原型。所有执行均为模拟，不会打开真实商家页面或发送消息。无需配置模型 API。</p>
+</aside>
+<div>
+<section><h2 id="case-heading">请选择或创建案件</h2><p id="case-info" class="muted"></p>
+<form id="plan-form"><h3>制定下一轮方案</h3>
+<label for="message">协商内容</label><textarea id="message" maxlength="5000" placeholder="留空时，根据案件事实和目标生成模板内容"></textarea>
+<label for="obstacle">模拟执行条件</label><select id="obstacle">
+<option value="captcha">遇到验证码，暂停接管</option><option value="login_expired">登录过期，暂停接管</option>
+<option value="human_service">需要人工客服</option><option value="unexpected_page">异常页面</option>
+<option value="none">无异常，直接等待结果评估</option></select>
+<button class="primary" id="create-plan" type="submit" disabled>生成待审核方案</button>
+<p class="muted">仅新案件或需调整方案的案件可发起新一轮。</p></form>
+</section>
+<section><h2>方案与授权 <span id="round-status" class="status">暂无方案</span></h2>
+<label for="rounds">方案历史</label><select id="rounds" aria-label="查看方案历史"></select>
+<details id="payload"><summary>方案原始数据</summary><pre id="plan">生成方案后显示本轮目标、渠道和具体动作。</pre></details>
+<div id="authorization" class="muted"></div>
+<div id="response"><label for="note">接管处理 / 结果说明</label><textarea id="note" maxlength="2000" placeholder="恢复执行或评估结果时，填写已处理的事项或商家的反馈"></textarea></div><div id="controls"></div>
+</section>
+</div>
+<section class="timeline"><h2>执行记录</h2><p class="muted">按发生顺序保留方案、授权、动作、暂停和评估记录。</p><ol id="events"></ol></section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const statusNames = {awaiting_approval:"待授权",running:"执行中",paused:"暂停待接管",awaiting_evaluation:"待评估",replan_required:"待重规划",completed:"已完成"};
+const eventNames = {plan_created:"方案已创建",authorization_decided:"授权决定",action_executed:"模拟动作已执行",execution_paused:"执行暂停",execution_resumed:"恢复执行",evaluation_requested:"等待结果评估",round_finished:"本轮结束"};
+let selectedCase = "", selectedRound = "", currentCase = null, task = null, busy = false;
+function node(tag,text,className){const item=document.createElement(tag);if(text!==undefined)item.textContent=text;if(className)item.className=className;return item}
+async function api(path,body){
+ const response=await fetch(path,body===undefined?{}:{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+ const data=await response.json();
+ if(!response.ok)throw new Error(data.detail?.message || (typeof data.detail==="string"?data.detail:JSON.stringify(data.detail)));
+ return data;
+}
+async function run(action){
+ if(busy)return;busy=true;$("note").disabled=true;document.body.dataset.busy="true";$("busy").textContent="正在处理…";$("notice").textContent="";
+ try{await action()}catch(error){$("notice").textContent=error.message}
+ finally{busy=false;$("note").disabled=false;document.body.dataset.busy="false";$("busy").textContent=""}
+}
+function note(){const value=$("note").value.trim();if(!value)throw new Error("请先填写接管处理或结果说明");return value}
+async function refresh(){
+ const cases=await api("/api/cases");$("cases").replaceChildren();
+ if(!cases.length){$("cases").append(node("option","暂无案件"));selectedCase="";currentCase=null;task=null;render();return}
+ if(!cases.some(item=>item.id===selectedCase))selectedCase=cases[0].id;
+ for(const item of cases){const option=node("option",item.title);option.value=item.id;$("cases").append(option)}
+ $("cases").value=selectedCase;await loadCase();
+}
+async function loadCase(){
+ currentCase=await api("/api/cases/"+selectedCase);
+ if(!currentCase.rounds.some(item=>item.id===selectedRound))selectedRound=currentCase.rounds.at(-1)?.id || "";
+ task=selectedRound?await api("/api/rounds/"+selectedRound):null;render();
+}
+function button(label,action,className){
+ const item=node("button",label,className||"primary");item.type="button";item.onclick=()=>run(action);$("controls").append(item);return item;
+}
+async function act(action,body){
+ await api("/api/rounds/"+task.id+"/"+action,body);$("note").value="";await loadCase();
+}
+function render(){
+ $("case-heading").textContent=currentCase?.title || "请选择或创建案件";
+ $("case-info").textContent=currentCase?currentCase.description+"\n目标："+currentCase.goal:"";
+ const latest=currentCase?.rounds.at(-1);
+ $("create-plan").disabled=!currentCase || (!!latest && latest.status!=="replan_required");
+ $("rounds").replaceChildren();
+ for(const round of currentCase?.rounds || []){const option=node("option","第 "+round.version+" 轮 · "+statusNames[round.status]);option.value=round.id;$("rounds").append(option)}
+ $("rounds").value=selectedRound;$("rounds").disabled=!task;
+ $("round-status").textContent=task?statusNames[task.status]:"暂无方案";
+ $("plan").textContent=task?JSON.stringify(task.plan,null,2):"生成方案后显示本轮目标、渠道和具体动作。";
+ $("payload").open=task?.pending?.kind==="approval";
+ $("payload").hidden=!task;
+ $("authorization").textContent="";
+ if(task?.authorization){
+  const auth=task.authorization;
+  $("authorization").textContent=auth.decision==="rejected"?"本轮方案已被拒绝。":
+   "已批准范围："+auth.allowed_actions.join("、")+"；有效至 "+new Date(auth.expires_at*1000).toLocaleString("zh-CN")+
+   (auth.revoked_at?"；本轮授权已失效":"");
+ }
+ $("controls").replaceChildren();$("events").replaceChildren();
+ $("response").hidden=!["takeover","evaluation","authorization_block"].includes(task?.pending?.kind);
+ if(!task)return;
+ for(const event of task.events){
+  const item=node("li");item.append(node("strong",eventNames[event.kind]||event.kind));
+  item.append(node("div",new Date(event.created_at*1000).toLocaleString("zh-CN"),"muted"));
+  const raw=node("details");
+  raw.append(node("summary","查看原始记录"),node("pre",JSON.stringify(event.details,null,2)));
+  item.append(raw);$("events").append(item);
+ }
+ const kind=task.pending?.kind;
+ if(kind==="approval"){
+  $("controls").append(node("h3","审核本轮执行范围"));
+  for(const [id,label] of [["inspect_page","查看模拟页面"],["send_message","发送上述模拟协商内容"]]){
+   const row=node("label",undefined,"check"),input=node("input");input.type="checkbox";input.id=id;input.checked=true;
+   row.append(input,node("span",label));$("controls").append(row);
+  }
+  const label=node("label","授权有效期（秒，1–86400）"),ttl=node("input");ttl.type="number";ttl.min="1";ttl.max="86400";ttl.value="3600";ttl.id="ttl";
+  $("controls").append(label,ttl);
+  button("批准本轮方案",()=>act("decision",{approved:true,allowed_actions:["inspect_page","send_message"].filter(id=>$(id).checked),ttl_seconds:Number($("ttl").value)}));
+  button("拒绝方案，重新规划",()=>act("decision",{approved:false}),"danger");
+ }else if(kind==="takeover"){
+  $("controls").append(node("p",task.pending.message));
+  button("人工处理完成，恢复执行",()=>act("resume",{note:note()}));
+  button("停止本轮，重新规划",()=>act("stop",{note:$("note").value.trim()||"用户停止本轮，要求重新规划"}),"danger");
+ }else if(kind==="authorization_block"){
+  $("controls").append(node("p",task.pending.message));
+  button("结束本轮并重新规划",()=>act("stop",{note:$("note").value.trim()||task.pending.message}),"danger");
+ }else if(kind==="evaluation"){
+  $("controls").append(node("p","根据模拟结果确认本轮是否达到目标。"));
+  button("已达目标，完成案件",()=>act("evaluation",{outcome:"reached",note:note()}));
+  button("未达目标，重新规划",()=>act("evaluation",{outcome:"unmet",note:note()}),"secondary");
+ }else if(task.status==="replan_required"){
+  $("controls").append(node("p","本轮已结束。请在上方调整内容并创建新方案，新方案需要重新授权。"));
+ }
+}
+$("case-form").onsubmit=event=>{event.preventDefault();run(async()=>{
+ const item=await api("/api/cases",{title:$("title").value,description:$("description").value,goal:$("goal").value});
+ selectedCase=item.id;selectedRound="";await refresh();
+})};
+$("plan-form").onsubmit=event=>{event.preventDefault();run(async()=>{
+ const item=await api("/api/cases/"+selectedCase+"/rounds",{message:$("message").value,obstacle:$("obstacle").value});
+ selectedRound=item.id;await loadCase();
+})};
+$("cases").onchange=()=>run(async()=>{selectedCase=$("cases").value;selectedRound="";await loadCase()});
+$("rounds").onchange=()=>run(async()=>{selectedRound=$("rounds").value;await loadCase()});
+$("refresh").onclick=()=>run(refresh);
+run(refresh);
+</script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有理 · 消费维权工作台</title><link rel="icon" href="/ui/mark.svg">
+<link rel="stylesheet" href="/ui/theme.css"><link rel="stylesheet" href="/ui/workspace.css">
+<script defer src="/ui/icons.js"></script><script defer src="/ui/workspace.js"></script>
+</head>
+<body>
+<div id="shell">
+<aside id="sidebar">
+ <div class="row rail-head">
+  <a class="brand" href="#home"><img src="/ui/mark.svg" alt="" width="30">有理</a>
+  <button class="ghost" data-search aria-label="搜索案件" title="搜索案件" data-icon="search"></button>
+  <button class="ghost" id="hide-nav" aria-label="收起侧栏" title="收起侧栏" data-icon="panel"></button>
+ </div>
+ <nav aria-label="主导航">
+  <a id="new-chat" href="#home" data-icon="newChat">新建案件</a>
+  <a data-icon="cases" href="#cases">我的案件<span id="pending-count" hidden></span></a>
+  <a data-icon="laws" href="#laws">法律法规</a>
+  <a data-icon="library" href="#library">纠纷案例</a>
+ </nav>
+ <section id="recent" hidden><h3>近期案件</h3><div id="conversations"></div></section>
+ <footer><button data-icon="help" data-open="guide">使用说明</button>
+ <button data-icon="settings" data-open="preferences">运行设置</button></footer>
+</aside>
+<button id="shade" aria-label="关闭侧栏"></button>
+<div id="desk">
+<div id="quick">
+ <a href="#home" title="工作台"><img src="/ui/mark.svg" width="29" alt="有理"></a>
+ <div class="tools">
+  <button class="ghost" id="toggle" aria-controls="sidebar" aria-label="展开侧栏" title="展开侧栏" data-icon="panel"></button>
+  <button class="ghost" data-search aria-label="搜索案件" title="搜索案件" data-icon="search"></button>
+  <button class="ghost" id="quick-new" aria-label="新建案件" title="新建案件" data-icon="newChat"></button>
+ </div>
+</div>
+<div id="notice" role="alert"></div>
+<main id="home" class="scroll">
+<div class="wrap">
+ <h1><img src="/ui/mark.svg" width="38" alt="">遇到了什么消费问题？</h1>
+ <div id="start"></div>
+ <div id="setup" hidden></div>
+ <section id="overview" hidden aria-label="进行中的案件"></section>
+</div></main>
+<main id="records" class="scroll" hidden>
+<div class="wrap">
+ <h1 id="collection"></h1>
+ <div id="filters"><label class="search" data-icon="search"><input id="query" type="search" aria-label="搜索"></label>
+ <div id="selects"></div></div>
+ <div class="row between" id="result-bar"><span id="count" role="status"></span><a id="offline" href="/cases" hidden target="_blank" rel="noopener" data-icon="arrow">独立案例目录</a></div>
+ <div id="records-list"></div>
+</div></main>
+<main id="work" hidden>
+ <div id="tabs" class="tools" role="group" aria-label="案件视图">
+  <button data-tab="stream">对话</button><button data-tab="file">材料</button><button data-tab="sources">依据</button><button data-tab="log">记录</button>
+ </div>
+ <div id="stage">
+ <div id="stream">
+  <div id="feed" aria-live="polite"></div>
+  <div class="row" id="statebar">
+   <span id="status" role="status"></span>
+   <button id="jump" class="ghost" hidden data-icon="down">查看授权</button>
+   <button id="retry" hidden>重试</button>
+   <button id="stop" class="ghost danger" hidden>停止任务</button>
+  </div>
+  <div id="follow"></div>
+ </div>
+ <aside id="file"><h2>案件材料</h2><div id="facts"></div><div id="evidence"></div></aside>
+ <section id="sources" hidden></section><section id="log" hidden><div id="trace"></div></section>
+ </div>
+</main>
+</div></div>
+<form id="composer">
+<textarea id="input" maxlength="10000" rows="2" aria-label="你的消费维权问题"></textarea>
+<div class="row">
+ <button type="button" data-icon="doc" class="ghost" id="template">填写模板</button>
+ <button type="button" class="ghost" id="examples" data-open="samples" data-icon="down">参考示例</button>
+ <button class="primary" id="send" type="submit" aria-label="发起维权" title="发起维权" data-icon="send"></button>
+</div>
+</form>
+<dialog id="samples" aria-label="参考示例"><div class="row between"><h2>参考示例</h2><button class="ghost" aria-label="关闭" data-icon="close" data-close></button></div><div id="prompts"></div></dialog>
+<dialog id="preferences" aria-label="运行设置"><div class="row between"><h2>运行设置</h2><button class="ghost" aria-label="关闭" data-icon="close" data-close></button></div>
+<div id="config"></div><p role="status" id="config-status"></p>
+<form id="model-config-form" class="settings-form">
+ <label>模型名称<input id="model-name" name="model_name" maxlength="200" autocomplete="off" required></label>
+ <label>Base URL<input id="model-base-url" name="base_url" type="url" maxlength="500" placeholder="https://api.openai.com/v1" required></label>
+ <label>API Key<input id="model-api-key" name="api_key" type="password" maxlength="2000" autocomplete="new-password" placeholder="留空则保留现有密钥"></label>
+ <div class="row between"><small>密钥只保存在本机配置文件，不会回显。</small><button class="primary" id="save-model-config" type="submit">保存并应用</button></div>
+</form>
+<div class="row between"><a href="/debug" target="_blank" rel="noopener">开发联调</a><button id="reload-config">重新检查配置</button></div></dialog>
+<dialog id="guide" aria-label="使用说明"><div class="row between"><h2>使用说明</h2><button class="ghost" aria-label="关闭" data-icon="close" data-close></button></div>
+<h3>准备案件</h3><p>写明商品、购买时间、遇到的问题和诉求。不要填写密码、验证码或完整银行卡号。</p>
+<h3>打开真实订单</h3><p>写明京东、淘宝或天猫，模型会根据诉求拟定方案。核对操作范围和截图权限后再授权。在平台完成登录后，原窗口回到订单页会尝试自动继续。未恢复时点「继续核对订单」。单独查单不允许发消息。</p>
+<h3>审核后再执行</h3><p>核对目标页面、披露范围和截图权限。批准后，browser-use 会根据当前页面选择下一步。如果方案包含对外沟通，请在批准前核对沟通目标和次数。已发出的消息无法通过停止任务撤回。</p>
+<h3>记录与隐私</h3><p>案件和已授权的截图保存在本机，未加密。模型服务会收到必要的案件和页面文字。可从「运行设置」查看服务地址。</p>
+<h3>查阅依据</h3><p>从知识库查看法条与相似案例，使用前核对原始来源及适用条件。单方投诉仅作参考。</p></dialog>
+</body></html>

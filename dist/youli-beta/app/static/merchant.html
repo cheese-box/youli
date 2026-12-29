@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有理 · 商家会话演示</title>
+<link rel="stylesheet" href="/ui/theme.css"><link rel="stylesheet" href="/ui/auxiliary.css"><link rel="icon" href="/ui/mark.svg">
+ </head>
+<body class="merchant"><main><a class="back" href="/#home" title="返回工作台"><img width="26" src="/ui/mark.svg" alt="">有理</a><h1>模拟商家客服</h1><p>仅限本机，不会联系真实商家。</p>
+<label class="scenario">反馈场景 <select id="scenario"><option value="order">商家索要订单号</option><option value="refusal">商家拒绝退款</option><option value="settlement">商家提出和解条件</option></select></label>
+<div id="messages" aria-live="polite"></div>
+<textarea aria-label="发给演示商家的消息" id="message" placeholder="输入要演练的协商内容" data-youli-chat-input required></textarea>
+<button type="button" id="send" class="primary" data-youli-send>发送</button>
+<small>切换场景将清空当前演示会话。</small>
+</main><script>
+const scenario=document.getElementById("scenario"),messages=document.getElementById("messages"),input=document.getElementById("message");
+const selected=new URL(location.href).searchParams.get("scenario");
+if(["order","refusal","settlement"].includes(selected))scenario.value=selected;
+function add(role,text){
+ const el=document.createElement("article");el.className=role;
+ const head=document.createElement("strong");head.textContent=role==="customer"?"消费者":"演示商家";
+ const content=document.createElement("p");content.textContent=text;el.append(head,content);messages.append(el);
+}
+function reset(){
+ messages.replaceChildren();
+ add("merchant",({order:"您好，请提供订单号，我们先核对购买记录。",refusal:"已超过店内七天退货期限，我们暂不支持退款。",settlement:"可以退还一半费用，条件是您不再提出任何投诉。请确认是否接受。"})[scenario.value]);
+}
+scenario.onchange=reset;
+document.getElementById("send").onclick=()=>{
+ const text=input.value.trim();if(!text){input.value="";input.reportValidity();return}add("customer",text);input.value="";
+ add("merchant",({order:"收到您的说明。请补充商品故障照片和购买记录，便于继续核查。",refusal:"我们已记录质量问题说明，可以安排检测，再根据检测结果协商退换。",settlement:"该条件需要您明确确认，目前尚未达成和解，也未发起退款。"})[scenario.value]);
+};
+reset();
+</script></body></html>

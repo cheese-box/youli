@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>有理 · 沙盒商城</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/ui/theme.css">
+<style>
+body{max-width:820px;margin:0 auto;padding:36px var(--pad)}
+header{display:flex;align-items:center;gap:12px}
+header strong{color:var(--brand)}
+main{margin-top:28px}
+h2{font-size:24px;margin-bottom:16px}
+h3{margin:24px 0 12px;border-top:1px solid var(--line);padding-top:20px}
+p{margin:9px 0;line-height:1.8}
+button{margin-top:12px}
+input,textarea{width:100%}
+textarea{margin-top:16px;resize:vertical;min-height:90px}
+.merchant,.buyer{padding:12px 0;border-bottom:1px solid var(--line)}
+.buyer{color:var(--brand)}
+.buyer:before{content:"买家 · "}
+.ticket{color:var(--ok)}
+main:has(input){display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 12px}
+main:has(input)>:is(h2,input){grid-column:1/-1}
+main:has(input) p{padding:14px 0}
+main:has(input) button{margin:0;font-size:13px}
+@media(max-width:520px){body{padding-top:18px}main:has(input) button{font-size:12px;padding:6px 9px}main:has(input) p{font-size:13px}}
+</style>
+<header><strong>有理 · 模拟商城</strong><small>虚拟订单与客服，不涉及真实资金</small></header>
+<main><h2>买家登录</h2><p>登录后可查看演练订单并联系模拟商家。</p><button id="login" class="primary">以虚拟买家登录</button></main>
+<script>
+const data=FIXTURE,main=document.querySelector('main');
+const el=(tag,text,cls)=>{const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;main.append(n);return n};
+function action(text,fn){el('button',text,'primary').onclick=fn}
+document.querySelector('#login').onclick=()=>{
+ main.replaceChildren();el('h2','我的订单');
+ const search=el('input','');search.type='search';search.placeholder='搜索商品';search.setAttribute('aria-label','搜索商品');
+ search.oninput=()=>{for(const b of main.querySelectorAll('button')) {
+   b.hidden=!b.textContent.includes(search.value);b.previousElementSibling.hidden=b.hidden;
+ }};
+ for(const item of [{product:'帆布购物袋',price:29,proof:'签收记录',id:'TEST-000'},data]){
+ el('p',item.id+' · '+item.product+'　¥'+item.price);
+ action('查看'+item.product,()=>{
+ history.pushState({},'', '/shop/detail');
+ main.replaceChildren();el('h2',item.product+'　¥'+item.price);el('p','订单 '+item.id+' · 模拟旗舰店 · 已签收');
+ el('p','证据：'+(item.proof||'暂无'));
+ if(item.id!==data.id){el('p','非目标订单');return}
+ action('联系商家',function(){
+ history.pushState({},'', '/shop/chat');
+ this.remove();el('h3','售后客服');el('p','客服：您好，请说明问题。','merchant');
+ const input=el('textarea','');input.dataset.youliChatInput='';input.placeholder='输入协商内容';input.setAttribute('aria-label','协商内容');input.required=true;
+ const send=el('button','发送','primary');send.dataset.youliSend='';
+ send.onclick=async()=>{
+ let text=input.value.trim();if(send.disabled)return;if(!text){input.value="";input.reportValidity();return}
+ send.disabled=true;input.value='';input.before(el('p',text,'buyer'));
+ const res=await fetch('/reply',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({history:[...document.querySelectorAll('.buyer,.merchant')].map(n=>[n.className,n.textContent]),messages:[...document.querySelectorAll('.buyer')].map(n=>n.textContent)})});
+ const {reply,next}=await res.json();
+ input.before(el('p','客服：'+reply,'merchant'));
+ if(next)action(next,function(){this.remove();el('h3',next==='申请平台介入'?'平台介入待审核':item.goal+'申请已登记','ticket')});
+ else send.disabled=false;
+ };
+ });
+ });
+ }
+};
+</script></html>

@@ -1,0 +1,47 @@
+/* 有理 · 工作台与独立页面共用 */
+:root{
+ --paper:#fff;--rail:#f6f7f7;--soft:#f6f8f7;--ink:#191c1b;--body:#343936;--muted:#6b726e;
+ --line:#eaedeb;--border:#dde2df;--brand:#087e4c;--hover:#06633e;--tint:#e4f5ec;
+ --accent:#07b866;--ok:#087f4c;--warn:#995e10;--error:#bf3136;--focus:#07a761;
+ --nav:252px;--control:39px;--max:960px;--pad:clamp(28px,5vw,88px);--radius:9px;
+ font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ font-variant-numeric:tabular-nums;color:var(--ink);background:var(--paper);accent-color:var(--brand);
+}
+*,*:before,*:after{box-sizing:border-box}
+[hidden]{display:none!important}
+body,h1,h2,h3,p,blockquote,dl,dd{margin:0}
+h1,h2,h3{font-weight:600;line-height:1.45;text-wrap:pretty}
+h1{font-size:26px;line-height:1.4}
+h2{font-size:17px}h3{font-size:15px}
+small,.muted,time{color:var(--muted);font-size:13px}
+a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+button,input,textarea,select{font:inherit;color:inherit}
+button,.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:var(--control);background:white;border:1px solid var(--border);border-radius:var(--radius);padding:6px 14px;cursor:pointer;font-size:14px;text-align:center;color:var(--ink);line-height:1.5}
+button:hover:not(:disabled),.btn:hover{background:var(--rail);text-decoration:none}
+button:active:not(:disabled){background:#e8ecea}
+button:disabled{opacity:.62;cursor:not-allowed}
+button.primary,.primary.btn{background:var(--brand);border-color:var(--brand);color:white}
+button.primary:hover:not(:disabled),.primary.btn:hover{background:var(--hover)}
+button.ghost,.ghost{background:none;border-color:transparent;padding:6px 9px}
+.danger,.error,#notice{color:var(--error)}
+input,select,textarea{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:8px 12px;min-width:0;max-width:100%}
+input:not([type=checkbox]),select{height:var(--control);padding-block:0}
+select{padding-right:30px;appearance:none;cursor:pointer;background:#fff url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23676f6c' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 9px center}
+input:hover,select:hover,textarea:hover{border-color:#abb6b0}
+button svg.icon,.source svg.icon{width:16px;height:16px}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline-offset:-2px}
+dialog[open]{overscroll-behavior:contain}
+input::placeholder,textarea::placeholder{color:#858d89}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+summary{cursor:pointer}summary:hover{color:var(--brand)}
+svg.icon{width:18px;height:18px;flex:none;display:inline-block;vertical-align:middle;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.row{display:flex;align-items:center;gap:12px}.between{justify-content:space-between}
+dt{color:var(--muted)}dd,small,p,pre,li,blockquote{overflow-wrap:anywhere}
+dl{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px 14px;font-size:13px}
+dd{white-space:pre-wrap}
+dialog{width:min(510px,92vw);max-height:86dvh;padding:0 24px 22px;border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 48px #10241a1a;color:var(--ink)}
+dialog::backdrop{background:rgb(18 28 22 / .32)}
+dialog .row:first-child{padding:14px 0 10px;border-bottom:1px solid var(--line);position:sticky;top:0;background:white}dialog .row:first-child button{margin-right:-7px}dialog p{color:var(--body);margin:10px 0}dialog h3{margin-top:20px}
+#notice:empty{display:none}#notice{padding:10px 16px;background:#fff4f0;font-size:13px;overflow-wrap:anywhere}
+@media(max-width:760px){:root{--pad:18px;--control:42px}h1{font-size:24px}button{min-height:40px}dl{grid-template-columns:5.5em minmax(0,1fr)}}
+
